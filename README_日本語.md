@@ -32,6 +32,7 @@
 | [TheAllyのカスタムノード](https://civitai.com/models/19625/comfyui-custom-nodes) | TheAllyによるComfyUIのカスタムノード | **カスタムノード** |
 | [WAS Node Suite](https://github.com/WASasquatch/was-node-suite-comfyui) | 100以上のノードを備えた拡張ノードスイート。画像処理、テキスト処理、数学、ビデオ、GIFなど！ | **カスタムノード** |
 | [WAS Node Suite Colab](https://colab.research.google.com/github/WASasquatch/comfyui-colab-was-node-suite/blob/main/ComfyUI_%2B_WAS_Node_Suite.ipynb) | WAS Node SuiteをインストールするComfyUI用のColab | **Colab** |
+| [ComfyUI-Labnana](https://github.com/exoticknight/ComfyUI-Labnana) | Labnana（Marswave）画像生成API用のComfyUIカスタムノード：テキスト→画像生成・画像編集・4K出力を1つのノードで実現、クレジット見積もりとタスク履歴も内蔵 | **カスタムノード** |
 
 ## その他のリンク
 

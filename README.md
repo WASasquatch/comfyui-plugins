@@ -34,6 +34,7 @@
 | [WAS Node Suite Colab](https://colab.research.google.com/github/WASasquatch/comfyui-colab-was-node-suite/blob/main/ComfyUI_%2B_WAS_Node_Suite.ipynb) | A colab for ComfyUI that will install WAS Node Suite | **Colab** |
 | [Apapach](https://codeberg.org/tekakutli/apapach) | An effort to use Comfy as a Diffusers alternative (python control of the graph), and an Emacs-UI built on top of that.  | **API** |
 | [YOY dropshipping](https://github.com/Continue7777/comfyui-yoy) | Comfyui plugins which can generate real product mockup and find the real supplier to produce! | **Custom Nodes** |
+| [ComfyUI-Labnana](https://github.com/exoticknight/ComfyUI-Labnana) | ComfyUI custom nodes for the Labnana (Marswave) image generation API: text-to-image, image editing and 4K output in one node, plus credit estimation and task history | **Custom Nodes** |
 
 ## Other Links
 

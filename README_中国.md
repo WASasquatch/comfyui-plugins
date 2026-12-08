@@ -32,6 +32,7 @@
 | [TheAlly's Custom Nodes](https://civitai.com/models/19625/comfyui-custom-nodes) | TheAlly 为 ComfyUI 定制的节点套件 | **自定义节点** |
 | [WAS Node Suite](https://github.com/WASasquatch/was-node-suite-comfyui) | 具有 100 多个节点的广泛节点套件，适用于高级工作流程。图像处理、文本处理、数学、视频、gif 等等！ | **自定义节点** |
 | [WAS Node Suite Colab](https://colab.research.google.com/github/WASasquatch/comfyui-colab-was-node-suite/blob/main/ComfyUI_%2B_WAS_Node_Suite.ipynb) | ComfyUI 提供 Colab，WAS Node Suite 会自动安装。 | **Colab** |
+| [ComfyUI-Labnana](https://github.com/exoticknight/ComfyUI-Labnana) | 面向 Labnana（Marswave）图像生成 API 的 ComfyUI 自定义节点：一个节点即可完成文生图、图像编辑与 4K 输出，并内置费用预估与任务历史功能 | **自定义节点** |
 
 ## 其他链接
 
